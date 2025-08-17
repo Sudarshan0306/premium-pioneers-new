@@ -7,6 +7,7 @@ import About from "../components/About/About";
 import FAQ from "../components/Faq/FAQ";
 import Navbar from "../components/Navbar/Navbar";
 import Footer from "../components/Footer/Footer";
+import Pricing from "../components/pricing/Pricing";
 
 const Home = () => {
   return (
@@ -18,6 +19,7 @@ const Home = () => {
       <Testimonials />
       <Benefits />
       <Audience />
+      <Pricing />
       <About />
       <FAQ />
     </div>
